@@ -1,0 +1,29 @@
+name: Feature request
+description: Yeni özellik veya iyileştirme önerisi
+title: "[Feature]: "
+labels: []
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Hangi kullanıcı veya operasyon problemi çözülüyor?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Önerilen çözüm
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatifler ve trade-off'lar
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kabul kriterleri
+      placeholder: "- [ ] ..."
+    validations:
+      required: true

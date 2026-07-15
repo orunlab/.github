@@ -1,0 +1,35 @@
+name: Engineering task
+description: Uygulama, altyapı veya araştırma iş paketi
+title: "[Task]: "
+labels: []
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Amaç
+      description: Bu iş tamamlandığında hangi sonuç elde edilmiş olacak?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Kapsam
+      placeholder: |
+        Dahil:
+        - ...
+
+        Kapsam dışı:
+        - ...
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Kabul kriterleri
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Teknik notlar / bağımlılıklar

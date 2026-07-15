@@ -1,0 +1,39 @@
+name: Bug report
+description: Tekrar üretilebilir bir hata bildirimi
+title: "[Bug]: "
+labels: []
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Özet
+      description: Ne oldu?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Tekrar üretme adımları
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Beklenen davranış
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Ortam
+      description: OS, sürüm, cihaz, commit/branch ve ilgili konfigürasyon.
+  - type: checkboxes
+    id: security
+    attributes:
+      label: Güvenlik kontrolü
+      options:
+        - label: Bu issue parola, token veya gizli veri içermiyor.
+          required: true
