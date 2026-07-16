@@ -1,5 +1,7 @@
-# OrunLab organization defaults
+# Organization Profile Repository
 
-Bu repo, OrunLab depolarında ortak kullanılan issue/PR şablonlarını, katkı ve güvenlik yönergelerini barındırır.
+This public repository contains only OrunLab's GitHub organization profile.
 
-Projeye özel kaynak kodu, gizli teknik planlar, gerçek altyapı değerleri veya secret'lar burada tutulmaz. Teknik içerik ilgili private repository'de yaşar.
+It must not contain internal documentation, source code, reusable workflows, issue templates, architecture details, credentials or device information. Product development remains in private repositories.
+
+No open-source license is granted for this repository's contents.

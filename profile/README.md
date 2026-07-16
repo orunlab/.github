@@ -1,7 +1,7 @@
 # OrunLab
 
-OrunLab, gömülü sistemler ve uzaktan donanım erişimi üzerine çalışan bir mühendislik laboratuvarıdır.
+OrunLab is building secure remote access to physical compute and embedded development hardware.
 
-Bu organizasyondaki depolar; platform altyapısı, otomasyon, donanım entegrasyonları ve geliştirici araçlarını barındırır.
+Our product and source code are developed in private repositories. Public repositories, if any, will be published intentionally and announced separately.
 
-İlk hedefimiz, fiziksel geliştirme kartlarının rezervasyon, güvenli erişim, programlama ve seri konsol yetenekleriyle uzaktan kullanılabildiği bir laboratuvar platformu oluşturmaktır.
+[orunlab.com](https://orunlab.com)
